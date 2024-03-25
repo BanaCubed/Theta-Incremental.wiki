@@ -2,17 +2,16 @@
 Welcome to the Theta-Incremental wiki!
 This wiki includes dev stuff and also gameplay stuff.
 
-# Gameplay Stuff
+# General Info
 The game currently has 1 prestige layer.
 
-## Theta
-Theta consists of buying upgrades repeatedly and is intentionally barebones.
+In order of unlocking, they are: Ranks
 
-## Ranks
-Ranks are currently unfinished. Ranks consist of resetting Theta's progress to gain permanent bonuses.
+In order of resetting, they are: Theta, Ranks
 
-# Developer Stuff
 
-## Changelog
+The game currently has 4* features.
 
-## Status
+In order of unlocking, they are: Theta, Upgrades, Ranks, Rank Energy
+
+*Rank Energy is under construction
