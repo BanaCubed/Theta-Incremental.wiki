@@ -1,3 +1,3 @@
-For gameplay information, go to GAMEPLAY
+THE WIKI IS UNDER CONSTRUCTION
 
-For development information, go to DEVELOPER
+INFORMATION MAY BE LACKING OR NOT EXIST YET
